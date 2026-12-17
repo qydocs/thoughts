@@ -1,0 +1,38 @@
+title = "碎碎念"
+theme = "hugo-book"
+
+defaultContentLanguage = "zh"
+languageCode = "zh-cn"
+enableGitInfo = true
+
+[markup.goldmark.renderer]
+  unsafe = true
+
+[markup.highlight]
+  codeFences = true
+  style = 'manni'
+
+[menu]
+[[menu.after]]
+  name = 'Home'
+  url = 'https://qydocs.github.io/'
+  weight = 10
+  [menu.after.params]
+    bookIcon = 'home'
+    bookNewTab = false
+
+[[menu.after]]
+  name = 'Github'
+  url = 'https://github.com/clay9'
+  weight = 11
+  [menu.after.params]
+    bookIcon = 'github'
+    bookNewTab = false
+
+[params]
+  BookBreadcrumbs = true
+  BookPageLinks = true
+  BookSection = '/'
+
+  BookRepo = "https://github.com/qydocs/thoughts/"
+  BookLastChangeLink = '{{ .Site.Params.BookRepo }}/commit/{{ .GitInfo.Hash }}'
