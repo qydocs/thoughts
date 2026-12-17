@@ -1,5 +1,5 @@
 +++
-title = "gtd"
+title = "GTD"
 draft = false
 weight = 1
 bookCollapseSection = false

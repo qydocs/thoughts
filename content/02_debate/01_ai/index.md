@@ -1,5 +1,5 @@
 +++
-title = "辩题: AI 时代, 程序员是否仍然不可替代"
+title = "AI 时代, 程序员是否仍然不可替代"
 draft = false
 weight = 1
 bookCollapseSection = false
