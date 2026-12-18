@@ -18,11 +18,8 @@ bookHidden = false
 同时, 如果外在存储能够提醒我们何时该思考何问题, 那么我们也不会因错过了某事而悔恨, _比如生日._ <br/>
 而这也是GTD的目的所在, 大脑只用来思考, 存储在脑外. <br/>
 
-<div class="hint">
-
-GTD不是用来提升效率的, 它是用来避免混乱的. 当你没有混乱, 就不需要它 <br/>
-
-</div>
+> [!NOTE] <br/>
+> GTD不是用来提升效率的, 它是用来避免混乱的. 当你没有混乱, 就不需要它 <br/>
 
 ---
 
@@ -85,18 +82,15 @@ GTD管理的是project和task. <br/>
 project是可完成的目标, 包含一系列task; <br/>
 task是可立即执行的action. <br/>
 
-<div class="hint">
-
-project 一定是可完成的. <br/>
-比如刷leetcode 这种就不是project, 因为没有终条件, 永远无法达到目标 <br/>
-而刷leetcode 10道题, 这种就是project. 其终止条件为10 道题. <br/>
-
-</div>
+> [!NOTE] <br/>
+> project 一定是可完成的. <br/>
+> 比如刷leetcode 这种就不是project, 因为没有终条件, 永远无法达到目标 <br/>
+> 而刷leetcode 10道题, 这种就是project. 其终止条件为10 道题. <br/>
 
 GTD使用capture - refile - reflect来管理project/task. <br/>
 
 1.  快速capture 到 inbox file, 不打断当前思路 <br/>
-2.  自动refile, inbox file 中的project/task 自动refile 到 task file / project file <br/>
+2.  自动refile. inbox 自动refile 到 task/project file <br/>
 3.  方便的reflect. 一般两个视角来回顾: <br/>
     -   按时间刻度回顾 <br/>
     -   按project/task 回顾 <br/>
