@@ -1,13 +1,7 @@
----
-title: "思想"
-draft: false
-weight: 1
-bookCollapseSection: false
-bookHidden: false
-params:
-  bookFlatSection: true
-  bookIcon: lightbulb
----
++++
+title = "思想"
+draft = false
++++
 
 工具会迭代, 概念会过时, 思想才会短暂的永恒! <br/>
 

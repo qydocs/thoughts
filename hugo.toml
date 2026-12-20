@@ -1,6 +1,7 @@
 title = "碎碎念"
-theme = "hugo-book"
+theme = "PaperMod"
 
+paginate = 5
 defaultContentLanguage = "zh"
 languageCode = "zh-cn"
 enableGitInfo = true
@@ -13,18 +14,34 @@ enableGitInfo = true
   style = 'manni'
 
 [menu]
-[[menu.after]]
-  name = 'Home'
-  url = 'https://qydocs.github.io/'
-  weight = 10
-  [menu.after.params]
-    bookIcon = 'home'
-    bookNewTab = false
+[[menu.main]]
+  name = "Archive"
+  url = "/archives/"
+  weight = 1
+
+[[menu.main]]
+  name = "Search"
+  url = "/search/"
+  weight = 2
+
+[[menu.main]]
+  name = "Tags"
+  url = "/tags/"
+  weight = 3
 
 [params]
-  BookBreadcrumbs = true
-  BookPageLinks = true
-  BookSection = '/'
+  env = "production"
+  author = "wcq"
+  defaultTheme = "auto"
+  disableThemeToggle = false
 
-  BookRepo = "https://github.com/qydocs/thoughts/"
-  BookLastChangeLink = '{{ .Site.Params.BookRepo }}/commit/{{ .GitInfo.Hash }}'
+  ShowReadingTime = true
+  ShowPostNavLinks = true
+  ShowBreadCrumbs = true
+  ShowCodeCopyButtons = true
+  ShowWordCount = true
+  comments = false
+
+  [params.homeInfoParams]
+    Title = "Hi there 👋"
+    Content = "Welcome to my blog"

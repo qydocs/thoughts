@@ -1,9 +1,6 @@
 +++
 title = "GTD"
 draft = false
-weight = 1
-bookCollapseSection = false
-bookHidden = false
 +++
 
 ## 为什么要用GTD {#为什么要用gtd}

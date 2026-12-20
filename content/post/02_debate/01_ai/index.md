@@ -1,9 +1,6 @@
 +++
 title = "AI 时代, 程序员是否仍然不可替代"
 draft = false
-weight = 1
-bookCollapseSection = false
-bookHidden = false
 +++
 
 ## 辩题 {#辩题}
