@@ -29,6 +29,11 @@ enableGitInfo = true
   url = "/tags/"
   weight = 3
 
+[[menu.main]]
+  name = "Links"
+  url = "https://qydocs.github.io/"
+  weight = 10
+
 [params]
   env = "production"
   author = "wcq"

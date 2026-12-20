@@ -1,5 +1,7 @@
 +++
 title = "AI 时代, 程序员是否仍然不可替代"
+date = 2026-12-20
+tags = ["AI"]
 draft = false
 +++
 

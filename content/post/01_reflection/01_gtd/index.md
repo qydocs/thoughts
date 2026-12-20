@@ -1,5 +1,7 @@
 +++
 title = "GTD"
+date = 2026-12-20
+tags = ["think"]
 draft = false
 +++
 

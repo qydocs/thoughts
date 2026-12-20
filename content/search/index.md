@@ -1,5 +1,5 @@
 +++
 title = "Search"
-layout = "archives"
+layout = "search"
 draft = false
 +++
