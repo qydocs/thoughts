@@ -20,14 +20,9 @@ enableGitInfo = true
   weight = 1
 
 [[menu.main]]
-  name = "Search"
-  url = "/search/"
-  weight = 2
-
-[[menu.main]]
   name = "Tags"
   url = "/tags/"
-  weight = 3
+  weight = 2
 
 [[menu.main]]
   name = "Links"
