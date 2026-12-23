@@ -3,7 +3,7 @@ theme = "PaperMod"
 
 paginate = 5
 defaultContentLanguage = "zh"
-languageCode = "zh-cn"
+locale = "zh-cn"
 enableGitInfo = true
 
 [markup.goldmark.renderer]
